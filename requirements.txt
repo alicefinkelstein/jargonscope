@@ -1,1 +1,8 @@
 streamlit
+transformers
+torch
+requests
+nltk
+matplotlib
+scipy
+numpy
